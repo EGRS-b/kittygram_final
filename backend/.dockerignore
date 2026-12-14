@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__
+*.py[cod]
+*.sqlite3
+.pytest_cache
+.ruff_cache
+.venv
+venv
+media
+collected_static
